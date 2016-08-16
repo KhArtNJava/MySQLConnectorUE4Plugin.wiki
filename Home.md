@@ -1,2 +1,3 @@
 Welcome to the MySQLConnectorUE4Plugin wiki!
-Table-of-contents
+
+[[Wiki Table-of-contents]]
