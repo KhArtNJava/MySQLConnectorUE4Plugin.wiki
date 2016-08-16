@@ -1,2 +1,2 @@
 # Functions
-* Creating connections
+* [[Creating connections]]
