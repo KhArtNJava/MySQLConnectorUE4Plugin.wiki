@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/KhArtNJava/MySQLConnectorUE4Plugin/master/wiki/imgs/screenshot_323.png)
+![alt text](https://raw.githubusercontent.com/KhArtNJava/MySQLConnectorUE4Plugin/master/wiki/imgs/screenshot_323.png "Blueprint query sample")
